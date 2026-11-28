@@ -25,6 +25,24 @@ Shows copy-to-clipboard buttons for text piped from standard input. Installs the
 brew install --cask ytyng/tap/clipboard-palette
 ```
 
+### Beckwell
+
+Tabbed terminal and chat window for Claude Code and Codex, locally or over
+SSH / Kubernetes. Installs the `beckwell` command alongside the app.
+
+```shell
+brew install --cask ytyng/tap/beckwell
+```
+
+### development-starter
+
+Launcher for quickly opening projects in `~/workspace` with VS Code, Claude Code,
+Codex and other tools.
+
+```shell
+brew install --cask ytyng/tap/development-starter
+```
+
 ### Side by Side Browser
 
 Two-pane browser for comparing before/after migration pages.

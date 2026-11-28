@@ -43,6 +43,15 @@ Codex and other tools.
 brew install --cask ytyng/tap/development-starter
 ```
 
+### Textpad
+
+Markdown scratchpad that saves as you type, with file history, AI completion,
+translation and voice input.
+
+```shell
+brew install --cask ytyng/tap/textpad
+```
+
 ### Side by Side Browser
 
 Two-pane browser for comparing before/after migration pages.

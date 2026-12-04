@@ -1,6 +1,6 @@
 cask "development-starter" do
-  version "0.5.0"
-  sha256 "76361a3aab0c3a2047083f1d565ab4f3c3608d50a3d01b25d575af313caf80c5"
+  version "0.6.0"
+  sha256 "53e48c44efc2f1bc0c1ac46364f7a298a476675a65f2f1d5eeae7274c2a2bb82"
 
   url "https://github.com/ytyng/development-starter/releases/download/v#{version}/development-starter_#{version}_universal.dmg"
   name "development-starter"

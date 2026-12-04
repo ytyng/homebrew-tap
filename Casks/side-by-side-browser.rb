@@ -1,6 +1,6 @@
 cask "side-by-side-browser" do
-  version "0.2.1"
-  sha256 "b65ae8a9e96995637fbdc42da68111f081dd4d39e5b17a26356c98f1931a10eb"
+  version "0.3.0"
+  sha256 "68bf9b761e90e3d043f338c5732d38e855f1dcebb2bd80f51bed7676ed48db87"
 
   # electron-builder turns the spaces in the product name into dots in the
   # artifact name, and keeps them in the app bundle name.

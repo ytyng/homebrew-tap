@@ -12,6 +12,8 @@ cask "development-starter" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   app "development-starter.app"
 
   # com.ytyng.development-starter is the `identifier` in src-tauri/tauri.conf.json.

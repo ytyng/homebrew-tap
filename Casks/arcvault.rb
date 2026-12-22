@@ -12,6 +12,8 @@ cask "arcvault" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   app "arcvault.app"
 
   # com.ytyng.arcvault is the `identifier` in src-tauri/tauri.conf.json, which

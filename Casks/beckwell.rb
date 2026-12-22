@@ -12,6 +12,8 @@ cask "beckwell" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   app "Beckwell.app"
   # The app detects being run through a symlink and acts as a command-line
   # client (`beckwell -p "..."`, `beckwell --target NAME DIR`), so the symlink

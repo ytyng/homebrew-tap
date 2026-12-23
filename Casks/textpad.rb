@@ -12,6 +12,8 @@ cask "textpad" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   app "Textpad.app"
 
   # com.ytyng.textpad is the `identifier` in src-tauri/tauri.conf.json. The

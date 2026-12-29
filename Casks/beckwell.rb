@@ -1,6 +1,6 @@
 cask "beckwell" do
-  version "0.67.0"
-  sha256 "4c42b91f5dc623a28aeb20b719e342b174678defe45b16e6164fd581296d0d14"
+  version "0.70.0"
+  sha256 "b9ae6dd821ccd78c6efb30419d6142b45937b900534857da5539113d568b7d1b"
 
   url "https://github.com/ytyng/beckwell/releases/download/v#{version}/Beckwell_#{version}_universal.dmg"
   name "Beckwell"

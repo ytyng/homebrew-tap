@@ -1,6 +1,6 @@
 cask "textpad" do
-  version "0.11.0"
-  sha256 "c71ecff90678c08990c2087c2b49513bdf9c2f4450dd10c6dbf3e3a7ea28a3db"
+  version "0.12.0"
+  sha256 "b7067cb474590789ac3798091995324dd60cbde82a9c69eb2f66a15534536d7b"
 
   url "https://github.com/ytyng/textpad/releases/download/v#{version}/Textpad_#{version}_universal.dmg"
   name "Textpad"

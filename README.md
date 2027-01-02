@@ -43,6 +43,14 @@ Codex and other tools.
 brew install --cask ytyng/tap/development-starter
 ```
 
+### Filesift
+
+Sort a folder of images with the keyboard: keep the good ones, trash the rest.
+
+```shell
+brew install --cask ytyng/tap/filesift
+```
+
 ### Textpad
 
 Markdown scratchpad that saves as you type, with file history, AI completion,

@@ -1,6 +1,6 @@
 cask "filesift" do
-  version "0.1.0"
-  sha256 "f635c526249ef08da6a628f458a2107212d977230e137d4ec870febbae576f21"
+  version "0.6.0"
+  sha256 "bc45309aa2733528ee0a58eedb254ca0ea8763ac50577fc222a466130a122294"
 
   url "https://github.com/ytyng/filesift/releases/download/v#{version}/Filesift_#{version}_universal.dmg"
   name "Filesift"
